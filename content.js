@@ -3,7 +3,7 @@
  *
  * - Replace anything in [square brackets] with your real numbers and text.
  * - Only change text INSIDE the "quotation marks". Keep every comma.
- * - PDFs live in assets/docs/. Keep the file names below.
+ * - PDFs live in . Keep the file names below.
  * - Order of the pitches below = order on the home page.
  */
 window.SITE = {
@@ -17,7 +17,7 @@ window.SITE = {
     linkedinUrl: "https://www.linkedin.com/in/blake-hansen5687/",
     linkedinLabel: "in/blake-hansen5687",
     location: "Milwaukee, Wisconsin",
-    resume: "assets/docs/resume.pdf"
+    resume: "resume.pdf"
   },
 
   pitches: [
@@ -64,8 +64,8 @@ window.SITE = {
         ["Next maturity", "[20XX] · $[XXX,XXX]"]
       ],
       source: "Source: [Bloomberg / FINRA TRACE / 10-K, Note X], as of [MM/DD/YYYY]. Leverage and coverage on LTM [Adj.] EBITDA.",
-      report: { file: "assets/docs/fi-01-report.pdf", length: "[xx] pages" },
-      deck: { file: "assets/docs/fi-01-deck.pdf", length: "[xx] slides" }
+      report: { file: "fi-01-report.pdf", length: "[xx] pages" },
+      deck: { file: "fi-01-deck.pdf", length: "[xx] slides" }
     },
     {
       id: "fi-02",
@@ -109,8 +109,8 @@ window.SITE = {
         ["Next maturity", "[20XX] · $[XXX,XXX]"]
       ],
       source: "Source: [Bloomberg / FINRA TRACE / 10-K, Note X], as of [MM/DD/YYYY]. Leverage and coverage on LTM [Adj.] EBITDA.",
-      report: { file: "assets/docs/fi-02-report.pdf", length: "[xx] pages" },
-      deck: { file: "assets/docs/fi-02-deck.pdf", length: "[xx] slides" }
+      report: { file: "fi-02-report.pdf", length: "[xx] pages" },
+      deck: { file: "fi-02-deck.pdf", length: "[xx] slides" }
     },
 
     /* ---------------- EQUITY ---------------- */
@@ -154,8 +154,8 @@ window.SITE = {
         ["Net leverage", "[x.x]x"]
       ],
       source: "Source: [FactSet / Bloomberg / 10-K, Item 8], as of [MM/DD/YYYY].",
-      report: { file: "assets/docs/eq-01-report.pdf", length: "[xx] pages" },
-      deck: { file: "assets/docs/eq-01-deck.pdf", length: "[xx] slides" }
+      report: { file: "eq-01-report.pdf", length: "[xx] pages" },
+      deck: { file: "eq-01-deck.pdf", length: "[xx] slides" }
     },
     {
       id: "eq-02",
@@ -197,8 +197,8 @@ window.SITE = {
         ["Net leverage", "[x.x]x"]
       ],
       source: "Source: [FactSet / Bloomberg / 10-K, Item 8], as of [MM/DD/YYYY].",
-      report: { file: "assets/docs/eq-02-report.pdf", length: "[xx] pages" },
-      deck: { file: "assets/docs/eq-02-deck.pdf", length: "[xx] slides" }
+      report: { file: "eq-02-report.pdf", length: "[xx] pages" },
+      deck: { file: "eq-02-deck.pdf", length: "[xx] slides" }
     }
   ]
 };

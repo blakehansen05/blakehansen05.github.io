@@ -1,5 +1,5 @@
 /*
- * In-browser PDF viewer built on pdf.js (assets/vendor/pdfjs, Apache-2.0).
+ * In-browser PDF viewer built on pdf.js (pdf.min.js, Apache-2.0).
  * Continuous scroll, page thumbnails, zoom, open-in-new-tab and download.
  */
 (function () {
@@ -7,7 +7,7 @@
 
   var pdfjsLib = window.pdfjsLib;
   if (pdfjsLib) {
-    pdfjsLib.GlobalWorkerOptions.workerSrc = "assets/vendor/pdfjs/pdf.worker.min.js";
+    pdfjsLib.GlobalWorkerOptions.workerSrc = "pdf.worker.min.js";
   }
 
   var SVG = function (paths, size) {
